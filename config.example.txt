@@ -1,0 +1,17 @@
+# Public template for a NEW local installation.
+# Copy this file privately to .env and fill your own settings.
+# These names are the convention used by the example Python modules.
+# Personal settings and keys must never be committed.
+
+PGHOST=127.0.0.1
+PGPORT=5432
+PGDATABASE=hardware_catalog_demo
+PGUSER=hardware_catalog_app
+PGPASSWORD=
+
+# Generate a unique key locally; do not reuse an example or somebody else's key.
+JWT_SECRET_KEY=
+
+# Optional chat. Leave disabled until your own Groq key is configured.
+CATALOG_CHAT_ENABLED=false
+GROQ_API_KEY=

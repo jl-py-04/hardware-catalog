@@ -1,0 +1,20 @@
+.env*
+*.env
+*.env.*
+.venv*/
+venv*/
+__pycache__/
+*.py[cod]
+.web/
+.states/
+.pytest_cache/
+# Private local configuration; commit the example modules instead.
+/database.py
+/auth_config.py
+# Local backups and archives.
+*.backup
+*.dump
+*.bak
+*.zip
+backup/
+backups/
