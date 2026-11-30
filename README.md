@@ -239,7 +239,6 @@ real database integration or generated answer. Local browser checks are separate
 
 ## Next steps
 
-- Prepare a clean GitHub repository and publish the project.
 - Complete hosting, HTTPS and desktop/mobile deployment checks.
 
 ## License and acknowledgements
