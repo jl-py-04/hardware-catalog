@@ -8,6 +8,10 @@ Its Reflex interface provides category searches, account features and an
 administrator area. It is a catalogue demo; purchasing and payments are outside
 the project scope.
 
+## Live demo
+
+Explore the [live hardware catalogue](https://hardware-jl-py.dev/).
+
 ## Features
 
 - Browse nine categories: CPUs, GPUs, motherboards, RAM, storage, power supplies,
@@ -236,10 +240,6 @@ python -m pytest tests/test_auth_permissions.py -v
 The regression tests use fakes and mock transports. They do not require a live
 PostgreSQL database or a Groq key, and they do not cover every browser flow,
 real database integration or generated answer. Local browser checks are separate.
-
-## Next steps
-
-- Complete hosting, HTTPS and desktop/mobile deployment checks.
 
 ## License and acknowledgements
 
