@@ -11,10 +11,21 @@ from pydantic import ValidationError
 import pytest
 
 import auth_models
+import auth_passwords
 import auth_tokens
 
 
 TEST_SECRET = "test-only-auth-permissions-signing-key-2026"
+
+
+def test_damaged_password_record_is_rejected():
+    password = "Synthetic login test"
+    stored = auth_passwords.hash_password(password)
+    assert auth_passwords.verify_password(password, stored)
+    assert not auth_passwords.verify_password("wrong", stored)
+
+    truncated = stored.rsplit("$", 1)[0]
+    assert auth_passwords.verify_password(password, truncated) is False
 
 
 @pytest.fixture

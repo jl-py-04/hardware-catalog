@@ -16,12 +16,12 @@ the applicable license files and notices when redistributing those components.
 | uvicorn | 0.58.0 | BSD-3-Clause | [Uvicorn](https://github.com/Kludex/uvicorn) |
 | pydantic | 2.14.4 | MIT | [Pydantic](https://github.com/pydantic/pydantic) |
 | starlette | 1.11.2 | BSD-3-Clause | [Starlette](https://github.com/Kludex/starlette) |
-| psycopg | 3.3.6 | LGPL-3.0-only | [Psycopg](https://github.com/psycopg/psycopg) |
-| psycopg-binary | 3.3.6 | LGPL-3.0-only; see binary libraries below | [Psycopg](https://github.com/psycopg/psycopg) |
+| psycopg | 3.3.11 | LGPL-3.0-only | [Psycopg](https://github.com/psycopg/psycopg) |
+| psycopg-binary | 3.3.11 | LGPL-3.0-only; see binary libraries below | [Psycopg](https://github.com/psycopg/psycopg) |
 | PyJWT | 2.15.1 | MIT | [PyJWT](https://github.com/jpadilla/pyjwt) |
-| pwdlib | 0.3.1 | MIT | [pwdlib](https://github.com/frankie567/pwdlib) |
+| pwdlib | 0.4.2 | MIT | [pwdlib](https://github.com/frankie567/pwdlib) |
 | argon2-cffi | 25.1.0 | MIT | [argon2-cffi](https://github.com/hynek/argon2-cffi) |
-| httpx | 0.28.1 | BSD-3-Clause | [HTTPX](https://github.com/encode/httpx) |
+| httpx | 0.29.0 | BSD-3-Clause | [HTTPX](https://github.com/encode/httpx) |
 | python-dotenv | 1.2.5 | BSD-3-Clause | [python-dotenv](https://github.com/theskumar/python-dotenv) |
 | python-multipart | 0.0.37 | Apache-2.0 | [python-multipart](https://github.com/Kludex/python-multipart) |
 | reflex | 0.12.1.post1 | Apache-2.0 | [Reflex](https://github.com/reflex-dev/reflex) |
@@ -34,14 +34,15 @@ metadata in an isolated test environment on December 6, 2026.
 Starlette 1.11.2, python-multipart 0.0.37, python-dotenv 1.2.5, FastAPI
 0.170.9, Reflex 0.12.1.post1 and Uvicorn 0.58.0 were checked against their
 wheel metadata on January 1, 2027.
-The MIT classification for pwdlib is also confirmed
-by its [v0.3.1 license text](https://github.com/frankie567/pwdlib/blob/v0.3.1/LICENSE).
+HTTPX 0.29.0, Psycopg 3.3.11, psycopg-binary 3.3.11 and pwdlib 0.4.2 were
+checked against their wheels on January 1, 2027. The pwdlib wheel includes
+the MIT license in its distribution metadata directory.
 Argon2 support is selected through the `pwdlib[argon2]` extra.
 
 ## Psycopg and binary libraries
 
-Psycopg 3.3.6 uses
-[LGPL-3.0-only](https://github.com/psycopg/psycopg/blob/3.3.6/LICENSE.txt).
+Psycopg 3.3.11 uses
+[LGPL-3.0-only](https://github.com/psycopg/psycopg/blob/3.3.11/LICENSE.txt).
 Its license and redistribution requirements remain applicable when the library
 is distributed with this project.
 

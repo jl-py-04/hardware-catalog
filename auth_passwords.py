@@ -3,7 +3,7 @@
 from secrets import token_urlsafe
 
 from pwdlib import PasswordHash
-from pwdlib.exceptions import UnknownHashError
+from pwdlib.exceptions import HashVerificationError, UnknownHashError
 
 
 _password_hasher = PasswordHash.recommended()
@@ -21,7 +21,7 @@ def verify_password(password: str, stored_hash: str | None) -> bool:
 
     try:
         matches = _password_hasher.verify(password, comparison_hash)
-    except UnknownHashError:
+    except (UnknownHashError, HashVerificationError):
         _password_hasher.verify(password, _DUMMY_PASSWORD_HASH)
         return False
 
