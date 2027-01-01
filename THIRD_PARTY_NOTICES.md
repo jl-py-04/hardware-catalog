@@ -12,25 +12,28 @@ the applicable license files and notices when redistributing those components.
 
 | Package | Version | License | Upstream project |
 | --- | --- | --- | --- |
-| fastapi | 0.165.2 | MIT | [FastAPI](https://github.com/fastapi/fastapi) |
+| fastapi | 0.170.9 | MIT | [FastAPI](https://github.com/fastapi/fastapi) |
 | uvicorn | 0.52.4 | BSD-3-Clause | [Uvicorn](https://github.com/Kludex/uvicorn) |
 | pydantic | 2.14.4 | MIT | [Pydantic](https://github.com/pydantic/pydantic) |
-| starlette | 1.7.0 | BSD-3-Clause | [Starlette](https://github.com/Kludex/starlette) |
+| starlette | 1.11.2 | BSD-3-Clause | [Starlette](https://github.com/Kludex/starlette) |
 | psycopg | 3.3.6 | LGPL-3.0-only | [Psycopg](https://github.com/psycopg/psycopg) |
 | psycopg-binary | 3.3.6 | LGPL-3.0-only; see binary libraries below | [Psycopg](https://github.com/psycopg/psycopg) |
 | PyJWT | 2.15.1 | MIT | [PyJWT](https://github.com/jpadilla/pyjwt) |
 | pwdlib | 0.3.1 | MIT | [pwdlib](https://github.com/frankie567/pwdlib) |
 | argon2-cffi | 25.1.0 | MIT | [argon2-cffi](https://github.com/hynek/argon2-cffi) |
 | httpx | 0.28.1 | BSD-3-Clause | [HTTPX](https://github.com/encode/httpx) |
-| python-dotenv | 1.2.3 | BSD-3-Clause | [python-dotenv](https://github.com/theskumar/python-dotenv) |
-| python-multipart | 0.0.32 | Apache-2.0 | [python-multipart](https://github.com/Kludex/python-multipart) |
-| reflex | 0.11.0 | Apache-2.0 | [Reflex](https://github.com/reflex-dev/reflex) |
+| python-dotenv | 1.2.5 | BSD-3-Clause | [python-dotenv](https://github.com/theskumar/python-dotenv) |
+| python-multipart | 0.0.37 | Apache-2.0 | [python-multipart](https://github.com/Kludex/python-multipart) |
+| reflex | 0.12.1.post1 | Apache-2.0 | [Reflex](https://github.com/reflex-dev/reflex) |
 | pytest | 9.2.0 | MIT | [pytest](https://github.com/pytest-dev/pytest) |
 
 Versions and license identifiers were checked against the installed distribution
 metadata on November 29, 2026; Reflex 0.11.0 was rechecked on November 30, 2026.
 FastAPI 0.165.2 and Pydantic 2.14.4 were checked against their distribution
 metadata in an isolated test environment on December 6, 2026.
+Starlette 1.11.2, python-multipart 0.0.37, python-dotenv 1.2.5, FastAPI
+0.170.9 and Reflex 0.12.1.post1 were checked against their wheel metadata
+on January 1, 2027.
 The MIT classification for pwdlib is also confirmed
 by its [v0.3.1 license text](https://github.com/frankie567/pwdlib/blob/v0.3.1/LICENSE).
 Argon2 support is selected through the `pwdlib[argon2]` extra.

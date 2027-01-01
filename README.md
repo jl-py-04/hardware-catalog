@@ -71,7 +71,7 @@ hardware_project/
 ## Local development
 
 The current development environment uses Python 3.15, PostgreSQL 18 and Windows
-PowerShell. The backend uses FastAPI, and the frontend uses Reflex 0.11.0.
+PowerShell. The backend uses FastAPI 0.170.9, and the frontend uses Reflex 0.12.1.post1.
 
 ### New installation
 
@@ -114,6 +114,10 @@ python -m uvicorn main:app --reload --env-file .env
 - Interactive API documentation: <http://127.0.0.1:8000/docs>
 
 ### Start Reflex
+
+For production, set a persistent `REFLEX_SECRET_KEY` in the UI service environment.
+Generate it from at least 32 random bytes, store it privately and forward the
+`/_reflex/session` endpoint through the same HTTPS proxy as the frontend.
 
 Open a second PowerShell terminal at the project root:
 
