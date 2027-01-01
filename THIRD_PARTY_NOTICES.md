@@ -13,7 +13,7 @@ the applicable license files and notices when redistributing those components.
 | Package | Version | License | Upstream project |
 | --- | --- | --- | --- |
 | fastapi | 0.170.9 | MIT | [FastAPI](https://github.com/fastapi/fastapi) |
-| uvicorn | 0.52.4 | BSD-3-Clause | [Uvicorn](https://github.com/Kludex/uvicorn) |
+| uvicorn | 0.58.0 | BSD-3-Clause | [Uvicorn](https://github.com/Kludex/uvicorn) |
 | pydantic | 2.14.4 | MIT | [Pydantic](https://github.com/pydantic/pydantic) |
 | starlette | 1.11.2 | BSD-3-Clause | [Starlette](https://github.com/Kludex/starlette) |
 | psycopg | 3.3.6 | LGPL-3.0-only | [Psycopg](https://github.com/psycopg/psycopg) |
@@ -32,8 +32,8 @@ metadata on November 29, 2026; Reflex 0.11.0 was rechecked on November 30, 2026.
 FastAPI 0.165.2 and Pydantic 2.14.4 were checked against their distribution
 metadata in an isolated test environment on December 6, 2026.
 Starlette 1.11.2, python-multipart 0.0.37, python-dotenv 1.2.5, FastAPI
-0.170.9 and Reflex 0.12.1.post1 were checked against their wheel metadata
-on January 1, 2027.
+0.170.9, Reflex 0.12.1.post1 and Uvicorn 0.58.0 were checked against their
+wheel metadata on January 1, 2027.
 The MIT classification for pwdlib is also confirmed
 by its [v0.3.1 license text](https://github.com/frankie567/pwdlib/blob/v0.3.1/LICENSE).
 Argon2 support is selected through the `pwdlib[argon2]` extra.
